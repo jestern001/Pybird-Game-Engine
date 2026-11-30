@@ -1,6 +1,6 @@
 # FAQs
 ## What is This?
-A single game engine entirely in the python standard library.
+A single game engine entirely in the python standard library.  The name comes from a working title/concert for"Bird Game", a hypothetical top down perspective adventure game that I'm using to define requirements.  Instead of supporting every feature ever, I want to support the needs of this hypothesis game.
 ## Why is this Needed?
 This isn't needed and is outshined by the fantastic Arcade package.  it was just an exercise in understanding the functional components of a working game engine and made me appreciate the Arcade package all the more.
 ## what does it Do? 
